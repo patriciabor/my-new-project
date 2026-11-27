@@ -1,4 +1,4 @@
-AI Poetry Generator
+# AI Poetry Generator
 
 Final project for the Building AI course
 
