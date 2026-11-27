@@ -2,7 +2,7 @@
 
 Final project for the Building AI course
 
-Summary
+## Summary
 
 AI Poetry Generator is an artificial intelligence project designed to help users create original poems based on a theme, mood, keywords, literary style or personal idea. The user provides the initial concept, while AI generates poetic suggestions that can be edited and improved by the author.
 
